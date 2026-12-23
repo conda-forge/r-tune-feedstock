@@ -3,7 +3,7 @@
 
 package:
   name: r-tune
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9abeb0c31e879118f2d2ada2bfee2338dc7c4acdda25c4795b50acb0354352ce
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
